@@ -52,12 +52,12 @@ jobs:
           persist-credentials: false
       - name: Verify Go
         id: ci
-        uses: michielvha/go-ci-action@ab14d6420148179e8d20ecc0b7cb89760193cb37 # v0.1.0
+        uses: michielvha/go-ci-action@4156d7bac57d36601ca5c4ffc4d8a4652c704f4d # v0.1.3
         with:
           go-version-file: ${{ inputs.go-version-file }}
           golangci-lint-config: ${{ inputs.golangci-lint-config }}
       - name: Build, sign, and release
-        uses: michielvha/goreleaser-action@99d53be595f6e73dbbd9adb136ea4c1cca86fe58 # v2.0.0
+        uses: michielvha/goreleaser-action@adbe427e4b79830b4df1e8786f6c769187aa42ff # v2.0.2
         env:
           GORELEASER_CURRENT_TAG: ${{ inputs.tag }}
         with:
