@@ -52,7 +52,7 @@ jobs:
           persist-credentials: false
       - name: Verify Go
         id: ci
-        uses: michielvha/go-ci-action@7d5d693ed95045102da4b2537b22d14c03f97408 # v0.1.6
+        uses: michielvha/go-ci-action@287fb749175237391a3513e87eb1a1cba9a84a49 # v0.1.8
         with:
           go-version-file: ${{ inputs.go-version-file }}
           golangci-lint-config: ${{ inputs.golangci-lint-config }}
